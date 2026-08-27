@@ -57,8 +57,8 @@ Soy **Ingeniero de Sistemas** orientado al desarrollo de software Full-Stack, In
 ## 📜 Educación, cursos y certificaciones.
 
 ### Formación académica
-* **Ingeniería de Sistemas** — Universidad Santa María *(2021 - En Curso)*.
-* **Inglés Intermedio (B1)** — ProIdiomas, Universidad Central de Venezuela *(2025 - En Curso)*.
+* **Ingeniería de Sistemas** — Universidad Santa María *(2021 - 2026)*.
+* **Inglés Intermedio (B1)** — ProIdiomas, Universidad Central de Venezuela *(2025 - 2026)*.
 
 ### Certificaciones tecnológicas
 * **Google Cloud & AI:**
