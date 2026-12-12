@@ -1,78 +1,95 @@
-# ¡Hola! Soy Diego Castillo 👋
+<div align="center">
 
-Soy **Ingeniero de Sistemas** orientado al desarrollo de software Full-Stack, Inteligencia Artificial y análisis de datos. Me especializo en diseñar e implementar soluciones tecnológicas robustas desde cero, optimizando procesos del mundo real a través del código estructurado y la automatización en la nube. 
+# Hi, I'm Diego Castillo 👋
 
----
+**Systems Engineer | Full-Stack Developer | AI & Data Automation**
 
-## 🛠️ Stack tecnológico.
+I design and build end-to-end software solutions, enterprise workflow automations, and AI-powered applications that turn manual processes into scalable systems.
 
-| Capa / Especialidad | Tecnologías dominadas |
-| :--- | :--- |
-| **Lenguajes de Programación** | JavaScript, Python, C, C++ |
-| **Desarrollo Web & Backend** | React (+ Vite), Node.js, FastAPI, HTML5, CSS3 |
-| **Desarrollo Móvil** | Flutter |
-| **Bases de Datos** | PostgreSQL, MySQL, MariaDB, MongoDB, SQLite3 |
-| **Herramientas & Analítica** | Google cloud platform, Power Apps, Power Automate, Sharepoint, Power BI, Excel, Git, GitHub, etc |
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-castillo-a59b0232b)
+[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/17qM3mL1QDTplDxotHaCwFcOalokt4kZw?usp=sharing)
+[![Certificates](https://img.shields.io/badge/Certificates-34A853?style=for-the-badge&logo=googleclassroom&logoColor=white)](https://drive.google.com/drive/folders/10VV4oKpcO5uBtJScKBREPGyZOREfbMCD?usp=sharing)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diego.castillo2830@gmail.com)
 
----
-
-## 💼 Experiencia laboral y proyectos destacados.
-
-### Inelectra — Pasante Desarrollador de Proyectos / Junior
-**Marzo 2026 – Actualmente**
-* **Proyecto principal:** Diseño y desarrollo de una plataforma web Full-Stack inteligente orientada a la digitalización, escaneo y extracción automatizada de información estructurada a partir de facturas comerciales, a la par de este proyecto tambien se me pidio buscar una solucion tecnologica para optimizar el proceso de firmas posterior a la extraccion de la informacion de las facturas para realizar ciertas solicitudes.
-* **Logros e impacto:**
-    * Analizar el flujo actual del proceso de facturacion, desde que se recibe la factura hasta mandarlo a firmar.
-    * Arquitectura ágil utilizando **React + Vite** y **Power Automate + Power Apps + Sharepoint + AdobeSign** para una experiencia de usuario fluida.
-    * Construcción de un backend de alto rendimiento con **FastAPI** y base de datos relacional **PostgreSQL**.
-    * Integración de modelos avanzados de Inteligencia Artificial mediante **Google Cloud Platform (GCP)** para tareas de Visión Artificial y procesamiento de lenguaje natural, automatizando tareas manuales administrativas.
- 
-### Aplicación Móvil para el Diagnóstico Visual de Madurez de Productos Hortofrutícolas con Machine Learning
-**Diciembre 2025 – Actualidad**
-* **Descripción:** Plataforma móvil integral diseñada para conectar a mayoristas y minoristas del sector agrícola, optimizando la cadena de suministro tradicional.
-* **Aspectos técnicos clave:**
-    * Desarrollo móvil con **Flutter** para despliegue multiplataforma, conectado a un backend con **FastAPI** y **PostgreSQL**.
-    * Componente innovador de IA: Integración del modelo de clasificación de imágenes **MobileNet** para evaluar y diagnosticar el nivel exacto de madurez de los productos agrícolas en tiempo real.
-    * Automatización logística mediante módulos de gestión de transporte de carga y emisión de facturas comerciales.
-
-### Sistema para el Control y Manejo del Inventario
-**Octubre 2025 – Diciembre 2025**
-* **Descripción:** Desarrollo e implementación de un sistema de escritorio robusto y seguro enfocado en la gestión integral de inventarios y flujos de ventas comerciales.
-* **Aspectos técnicos clave:**
-    * Desarrollado íntegramente en **Python** utilizando **Tkinter** para la interfaz gráfica y **MariaDB** como motor de datos.
-    * Optimización en la toma de decisiones mediante un sistema de alertas automáticas por bajo stock y generación de reportes en PDF.
-    * Módulo de estadísticas visuales personalizadas integrando **Matplotlib**.
-    * Mecanismo de seguridad con respaldos automatizados de la base de datos en la nube (Google Drive) usando **Google Cloud Platform (GCP)**.
-
-### Plataforma Web para el Seguimiento Psicopedagógico de Niños Especiales
-**Octubre 2025 – Enero 2026**
-* **Descripción:** Aplicación web Full-Stack con diseño 100% responsivo orientada a digitalizar y optimizar el control institucional clínico y educativo, eliminando la dependencia del papel.
-* **Aspectos técnicos clave:**
-    * Stack tecnológico basado en **HTML, CSS, JavaScript, Node.js** y **PostgreSQL**.
-    * Centralización y agilidad en el acceso a datos desde cualquier dispositivo.
-    * Diseño de módulos críticos: Gestión avanzada de roles de usuario, expedientes clínicos individuales y agendamiento inteligente de citas.
+</div>
 
 ---
 
-## 📜 Educación, cursos y certificaciones.
+## 🛠️ Tech stack
 
-### Formación académica
-* **Ingeniería de Sistemas** — Universidad Santa María *(2021 - 2026)*.
-* **Inglés Intermedio (B1)** — ProIdiomas, Universidad Central de Venezuela *(2025 - 2026)*.
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 
-### Certificaciones tecnológicas
-* **Google Cloud & AI:**
-    * **Google AI Essentials** *(Google)*
-    * **Google Prompting Essentials** *(Google)*
-* **Desarrollo de Software & Datos:**
-    * **Experto en Análisis de Datos** *(Udemy)*
-    * **SQL TOTAL: Bases de datos de 0 a Avanzado** *(Udemy)*
-    * **Creación de aplicaciones e interfaces gráficas con Python** *(Udemy)*
+**Web, mobile & backend**  
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Databases**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**Cloud, Data & Automation**  
+![Google Cloud Platform](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white)
+![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=flat-square&logo=powerapps&logoColor=white)
+![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=flat-square&logo=microsoftsharepoint&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-## 📬 Contacto e información extra.
+## 💼 Experience
 
-* [Linkedin](in/diego-castillo-a59b0232b) 
-* [Portafolio](https://drive.google.com/drive/folders/17qM3mL1QDTplDxotHaCwFcOalokt4kZw?usp=sharing)
-* [Cursos](https://drive.google.com/drive/folders/10VV4oKpcO5uBtJScKBREPGyZOREfbMCD?usp=sharing)
+### **Inelectra** · *Caracas, Venezuela*
+**Programmer Analyst** *(Oct 2026 – Present)*
+- Developing internal software applications and cross-departmental workflow automations to optimize corporate operations.
+
+**Software Development Intern** *(Mar 2026 – Oct 2026)*
+- **AI Invoice Platform:** Engineered a Full-Stack web app (**React, Vite, FastAPI, PostgreSQL, GCP**) using AI models to extract structured data from commercial invoices (PDFs/images), validate supplier banking details against **SAP**, and streamline approval/signature flows.
+- **BI & ETL Modernization:** Migrated complex financial Excel macros and dashboards to **Power BI**, designing scalable ETL pipelines using **Python (Pandas)** and **Power Query**.
+- **Process Automation:** Built **Office Scripts (TypeScript)** in Excel for high-volume data reconciliation and a **Google Apps Script** bot to automatically fetch daily exchange rates across target countries.
+
+---
+
+## 🚀 Featured projects
+
+### 🍎 AI Produce Ripeness Diagnostic App *(Thesis Project)*
+*`Flutter` · `FastAPI` · `PostgreSQL` · `EfficientNetB3` · `YOLOv11` · `GCP`*
+- Cross-platform mobile app connecting agricultural wholesalers and retailers to optimize supply chain logistics.
+- Integrates computer vision models (**EfficientNetB3 & YOLOv11**) for real-time ripeness classification alongside freight tracking and commercial invoicing modules.
+
+### 📦 Inventory & Sales Management System
+*`Python` · `Tkinter` · `MariaDB` · `Matplotlib` · `GCP`*
+- Modular desktop application for grocery retail operations featuring inventory control, sales tracking, low-stock alerts, and PDF reporting.
+- Includes visual analytics dashboards (daily, weekly, and monthly trends) and automated cloud database backups via **Google Cloud Platform**.
+
+### 🩺 Psychopedagogical Tracking Web Platform
+*`Node.js` · `JavaScript` · `PostgreSQL` · `HTML5` · `CSS3`*
+- Fully responsive web application built to digitize clinical and educational records for children with special needs.
+- Features role-based access control, individual clinical files, and smart appointment scheduling.
+
+---
+
+## 🎓 Education & certifications
+
+**Education**
+- **B.S. in Systems Engineering** — Universidad Santa María *(2021 – 2026)*
+- **English (Intermediate B1)** — ProIdiomas, Universidad Central de Venezuela *(2025 – 2026)*
+
+**Selected Certifications**
+- **AI & Cloud:** Google AI Essentials · Google Prompting Essentials *(Google)* · Agentic AI Foundations · Prompt Engineering *(Dell)*
+- **Data & Development:** Introduction to Data Engineering · Flutter and Dart *(IBM)* · Data Analysis Expert · SQL Total · Python GUI Applications *(Udemy)*
