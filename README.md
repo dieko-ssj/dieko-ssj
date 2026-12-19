@@ -41,7 +41,7 @@ I design and build end-to-end software solutions, enterprise workflow automation
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**Cloud, Data & Automation**  
+**Cloud, data & automation**  
 ![Google Cloud Platform](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white)
@@ -55,13 +55,13 @@ I design and build end-to-end software solutions, enterprise workflow automation
 ## 💼 Experience
 
 ### **Inelectra** · *Caracas, Venezuela*
-**Programmer Analyst** *(Oct 2026 – Present)*
+**Programmer analyst** *(Oct 2026 – Present)*
 - Developing internal software applications and cross-departmental workflow automations to optimize corporate operations.
 
-**Software Development Intern** *(Mar 2026 – Oct 2026)*
-- **AI Invoice Platform:** Engineered a Full-Stack web app (**React, Vite, FastAPI, PostgreSQL, GCP**) using AI models to extract structured data from commercial invoices (PDFs/images), validate supplier banking details against **SAP**, and streamline approval/signature flows.
+**Software development intern** *(Mar 2026 – Oct 2026)*
+- **AI invoice platform:** Engineered a Full-Stack web app (**React, Vite, FastAPI, PostgreSQL, GCP**) using AI models to extract structured data from commercial invoices (PDFs/images), validate supplier banking details against **SAP**, and streamline approval/signature flows.
 - **BI & ETL Modernization:** Migrated complex financial Excel macros and dashboards to **Power BI**, designing scalable ETL pipelines using **Python (Pandas)** and **Power Query**.
-- **Process Automation:** Built **Office Scripts (TypeScript)** in Excel for high-volume data reconciliation and a **Google Apps Script** bot to automatically fetch daily exchange rates across target countries.
+- **Process automation:** Built **Office Scripts (TypeScript)** in Excel for high-volume data reconciliation and a **Google Apps Script** bot to automatically fetch daily exchange rates across target countries.
 
 ---
 
@@ -72,12 +72,12 @@ I design and build end-to-end software solutions, enterprise workflow automation
 - Cross-platform mobile app connecting agricultural wholesalers and retailers to optimize supply chain logistics.
 - Integrates computer vision models (**EfficientNetB3 & YOLOv11**) for real-time ripeness classification alongside freight tracking and commercial invoicing modules.
 
-### 📦 Inventory & Sales Management System
+### 📦 Inventory & sales management system
 *`Python` · `Tkinter` · `MariaDB` · `Matplotlib` · `GCP`*
 - Modular desktop application for grocery retail operations featuring inventory control, sales tracking, low-stock alerts, and PDF reporting.
 - Includes visual analytics dashboards (daily, weekly, and monthly trends) and automated cloud database backups via **Google Cloud Platform**.
 
-### 🩺 Psychopedagogical Tracking Web Platform
+### 🩺 Psychopedagogical tracking web platform
 *`Node.js` · `JavaScript` · `PostgreSQL` · `HTML5` · `CSS3`*
 - Fully responsive web application built to digitize clinical and educational records for children with special needs.
 - Features role-based access control, individual clinical files, and smart appointment scheduling.
@@ -90,6 +90,6 @@ I design and build end-to-end software solutions, enterprise workflow automation
 - **B.S. in Systems Engineering** — Universidad Santa María *(2021 – 2026)*
 - **English (Intermediate B1)** — ProIdiomas, Universidad Central de Venezuela *(2025 – 2026)*
 
-**Selected Certifications**
+**Selected certifications**
 - **AI & Cloud:** Google AI Essentials · Google Prompting Essentials *(Google)* · Agentic AI Foundations · Prompt Engineering *(Dell)*
 - **Data & Development:** Introduction to Data Engineering · Flutter and Dart *(IBM)* · Data Analysis Expert · SQL Total · Python GUI Applications *(Udemy)*
